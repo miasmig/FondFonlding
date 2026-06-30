@@ -1,0 +1,4 @@
+repository "shirtpacking/shirtpacking@1375924099264@cloud"
+  path "/"
+    br "/main"
+    co "/main"
